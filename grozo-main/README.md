@@ -159,7 +159,7 @@ We welcome contributions! Here's how you can help:
 - **Framework**: React Native with Expo
 - **AI Provider**: Google Gemini
 - **License**: MIT License
-- **Repository**: https://github.com/chetanck03/grozo
+
 
 ---
 
